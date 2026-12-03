@@ -232,6 +232,14 @@
         "image": "https://down-vn.img.susercontent.com/file/vn-11134201-81ztc-mvo3mngs1oueed.webp",
         "imagePosition": "84% 31%"
       },
+            {
+              "component": "L298N Điều khiển động cơ",
+              "description": "Thực hành điều khiển mạch cầu H",
+              "category": "Sử dụng theo bài",
+              "shopeeLink": "https://shopee.vn/product/301200659/53072539797?exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEkwAAAAymuy5im0dq7x0-LL9z-IhCEm1Y7mStZdQFGd-Yc1_hK79Ij2AhcIC0zyvxJvfzTFBTT6VDtHzwMmgQof2RdAp8UlqCEsN-bCD48iKCyGF_jEfP6aWq9w5xys-SNI2D_ze09qYyDfyejgf3bJYGnzWFGJ3ue6QoldRk_5vNcc6Qt5DqSZljGtJ3kAF0SM9nEw&mmp_pid=an_17300340393&uls_trackid=5798etba00ga&utm_campaign=id_9sSCk8bE8RN&utm_content=----&utm_medium=affiliates&utm_source=an_17300340393&utm_term=fxuwqox51j9a",
+              "image": "https://down-vn.img.susercontent.com/file/vn-11134201-81ztc-mw83clr5iltydf@resize_w900_nl.webp",
+              "imagePosition": "84% 31%"
+            },
       {
         "component": "CH340 USB TO TTL",
         "description": "Giao tiếp UART với máy tính",
